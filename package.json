@@ -1,0 +1,24 @@
+{
+  "name": "pokemon-redeem-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Userscript for redeem.tcg.pokemon.com that submits each scanned Pokémon TCG Live code and redeems them in batches of 10.",
+  "license": "MIT",
+  "author": "thomvandevin",
+  "homepage": "https://github.com/thomvandevin/pokemon-redeem-helper",
+  "repository": "github:thomvandevin/pokemon-redeem-helper",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@heroui/styles": "^3.2.8",
+    "@tailwindcss/cli": "^4.3.5",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  }
+}
